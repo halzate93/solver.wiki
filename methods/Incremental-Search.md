@@ -4,7 +4,6 @@ We must ensure that the function is continuous because it gives us the ability t
 
 Eventhough *f(x)* can cross the x axis many times, we will point only the first one found in this iteration, if you want to find other roots, you can run the program again starting after the already found root.
 
---------------------------------------------------------------------------------
 ##Pseudocode
 ### Input
 - **x0:** The starting *x* value.
@@ -21,7 +20,7 @@ Eventhough *f(x)* can cross the x axis many times, we will point only the first 
 - An interval containing a root.
 - A root.
 - No roots found message.
--------------------------------------------------------------------------------
+
     begin procedure incrementalSearch(x0, dx, n, f(x))
         root := false;
         xi := x0;
