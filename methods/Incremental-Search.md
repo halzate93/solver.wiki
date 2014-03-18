@@ -20,7 +20,8 @@ Eventhough *f(x)* can cross the x axis many times, we will point only the first 
 - An interval containing a root.
 - A root.
 - No roots found message.
-`
+
+``
 begin procedure incrementalSearch(x0, dx, n, f(x))
     root := false;
     xi := x0;
@@ -51,4 +52,4 @@ begin procedure incrementalSearch(x0, dx, n, f(x))
         print("No root has been found.");
     endif
 end
-`
+``
