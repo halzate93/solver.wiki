@@ -21,33 +21,33 @@ Eventhough *f(x)* can cross the x axis many times, we will point only the first 
 - A root.
 - No roots found message.
 
-`begin procedure incrementalSearch(x0, dx, n, f(x))
-    root := false;
-    xi := x0;
-    yi := f(x0);
+    begin procedure incrementalSearch(x0, dx, n, f(x))
+        root := false;
+        xi := x0;
+        yi := f(x0);
 
-    if(yi = 0) then
-        root := true;
-        print(yi + " is a root.");
-    endif
-    
-    for(i := 1; !root && i < n; n++) do
-        x := xi + dx;
-        y := f(xi);
- 
-        if (y = 0) then
-            print(y + " is a root.");
+        if(yi = 0) then
             root := true;
-        else if(y * yi < 0) then
-            print("Root in [" + xi + ", " + x + "]");
-            root := true;
+            print(yi + " is a root.");
         endif
+    
+        for(i := 1; !root && i < n; n++) do
+            x := xi + dx;
+            y := f(xi);
+ 
+            if (y = 0) then
+                print(y + " is a root.");
+                root := true;
+            else if(y * yi < 0) then
+                print("Root in [" + xi + ", " + x + "]");
+                root := true;
+            endif
 
-        xi := x;
-        yi := y;
-    endfor
+            xi := x;
+            yi := y;
+        endfor
 
-    if(!root) then
-        print("No root has been found.");
-    endif
-end`
+        if(!root) then
+            print("No root has been found.");
+        endif
+    end
