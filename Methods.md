@@ -1,1 +1,1 @@
-1. [Incremental Search](Incremental-Search.md)
+1. [Incremental Search](Incremental-Search)
