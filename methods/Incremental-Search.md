@@ -1,4 +1,3 @@
-# Incremental Search
 Starting with a given continuous function *f(x)* we will find and interval where it crosses the x axis, this method doesn't always finds a solution, however it is the most easy and understandable of all the equation solving methods.
 
 We must ensure that the function is continuous because it gives us the ability to assume that when **f(xi) \* f(xf) < 0** we have a sign change in *f(x)*, therefore we crossed the x axis.
