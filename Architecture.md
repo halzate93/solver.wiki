@@ -7,6 +7,7 @@ We are building a common component for both Desktop and Mobile versions of the s
 
 ![Components](http://s30.postimg.org/s8htu616p/7wd_AIg_Ki_GL1_Fha_JD_4_BEAD.png)
 
+# Hierarchy
 And the methods used to solve the equations follow the next hierarchy:
 
 ![Hierarchy](http://s30.postimg.org/6xk9pwj29/Fu_J3cqx_Wum_Kp_C2v8_CC8_C0.png)
