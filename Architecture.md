@@ -1,9 +1,12 @@
 This application is currently under development, and agile designing methods are being used to model and enhance all the functionalities.
 This is a global scheme of how does solver work.
+
 ![Global Scheme](http://s30.postimg.org/7045cqmpt/Wk_Xh213_B0vmx_Ai0_P_E6_E6_D.png)
 
 We are building a common component for both Desktop and Mobile versions of the software.
+
 ![Components](http://s30.postimg.org/s8htu616p/7wd_AIg_Ki_GL1_Fha_JD_4_BEAD.png)
 
 And the methods used to solve the equations follow the next hierarchy:
+
 ![Hierarchy](http://s30.postimg.org/6xk9pwj29/Fu_J3cqx_Wum_Kp_C2v8_CC8_C0.png)
