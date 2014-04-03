@@ -1,11 +1,17 @@
 ### Preliminary
+Serves to find an approximation withouth too many effort.
+
 1. [Incremental Search](Incremental-Search)
 
-### Open
+### Closed
+Looks for a root in a closed interval *[a, b]*
+
 2. Bisection
 3. Fake Rule
 
-### Closed
+### Open
+Keeps improving an initial approximation *xa*
+
 4. [Fixed Point](Fixed-Point)
 5. Newton's
 6. Secant
