@@ -27,28 +27,28 @@ begin procedure incrementalSearch(x0, dx, n, f(x))
     yi := f(x0);
 
     if(yi = 0) then
-        root := true;
-        print(yi + " is a root.");
+        root := true
+        yi is a root.
     endif
 
     for(i := 1; !root && i < n; n++) do
-        x := xi + dx;
-        y := f(xi);
+        x := xi + dx
+        y := f(xi)
  
         if (y = 0) then
-            print(y + " is a root.");
-            root := true;
+            print(y + " is a root.")
+            root := true
         else if(y * yi < 0) then
-            print("Root in [" + xi + ", " + x + "]");
-            root := true;
+            root in [xi, x]
+            root := true
         endif
 
-        xi := x;
-        yi := y;
+        xi := x
+        yi := y
     endfor
 
     if(!root) then
-        print("No root has been found.");
+        no root has been found
     endif
 end
 ````
