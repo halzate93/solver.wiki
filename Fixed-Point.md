@@ -1,14 +1,12 @@
 This is the first one of the open methods, here we don't have
 an interval where we will look further, instead we have just an
 starting approximation that could or could not be near a root.
-
 The trick is having a function called g(x), where we will replace
 our last approximation and get a better one, hoping to move closer
 to a root.
 
 The method will keep refining the approximation until the error is
 less than a given tolerance or a max count of iterations is reached.
-
 The better our g(x) function the faster will this method be.
 
 ##Pseudocode
