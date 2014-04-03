@@ -13,6 +13,6 @@ Looks for a root in a closed interval *[a, b]*
 Keeps improving an initial approximation *xa*
 
 4. [Fixed Point](Fixed-Point)
-5. Newton's
+5. [Newton's](Newton's)
 6. Secant
 7. Multiple Roots
