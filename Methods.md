@@ -15,4 +15,4 @@ Keeps improving an initial approximation *xa*
 4. [Fixed Point](Fixed-Point)
 5. [Newton's](Newton's)
 6. [Secant](Secant)
-7. Multiple Roots
+7. [Multiple Roots](Multiple-Roots)
