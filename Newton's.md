@@ -30,7 +30,7 @@ value of the next approximation with *g(x) = x - f(x)/f'(x)*.
 - *f'(x)* reached zero exception.
 
 ````
-begin procedure newton(xa, t, n, g(x), f(x))
+begin procedure newton(xa, t, n, f'(x), f(x))
     y := f(x0)
     dy := f'(x0)
     i := 0
