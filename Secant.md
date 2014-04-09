@@ -21,3 +21,35 @@ value of the next approximation with *g(x1, x0) = x1 - f(x1)(x1 - x0)/(f(x1)-f(x
 - An approximation with an error less than *t*.
 - No roots found message.
 - *f(x1) - f(x0)* reached zero exception, may be a multiple root.
+````
+begin procedure secant(x0, x1, t, n, f(x))
+    y0 := f(x0)
+    if(y0 = 0) then
+        x0 is root
+    else
+        y1 := f(x1)
+        i := 0
+        e := t + 1
+        den := y1 - y0
+        while(y1 != 0 && e > t && i < n && den != 0) do
+            xn := x1 - y1 * (x1 - x0)/den
+            y0 := y1
+            x0 := x1
+            x1 := xn
+            y1 := f(x1)
+            e := calcError(x1, x0)
+            i++
+        endwhile
+
+        if(y = 0) then
+            found root in xa
+        else if(e < t) then
+            found approximation with e < t in xa
+        else if(den = 0)
+            den became zero, possible multiple root
+        else
+            fail in i iterations
+        endif
+    endif
+end
+````
