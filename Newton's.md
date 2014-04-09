@@ -21,8 +21,7 @@ the method will slow down, and if it reaches zero, we will have an exception.
 ### Process
 - Follows the same process as [Fixed Point](Fixed-Point) but calculates the
 value of the next approximation with *g(x) = x - f(x)/f'(x)*.
-- An exception is thrown if at any moment the function *f'(x)* is zero, if so,
-throws an exception.
+- An exception is thrown if at any moment the function *f'(x)* is zero, if.
 
 ### Output
 - A root.
@@ -31,7 +30,7 @@ throws an exception.
 - *f'(x)* reached zero exception.
 
 ````
-begin procedure fixedPoint(xa, t, n, g(x), f(x))
+begin procedure newton(xa, t, n, g(x), f(x))
     y := f(x0)
     dy := f'(x0)
     i := 0
