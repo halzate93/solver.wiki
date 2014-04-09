@@ -13,7 +13,7 @@ The convergence of this method is almost cuadratic, exactly it is 1.7 it means t
 
 ### Process
 - Follows the same process as [Fixed Point](Fixed-Point) but calculates the
-value of the next approximation with *g(x1, x0) = x1 - f(x1) \* (x1 - x0)/(f(x1)-f(x0))*.
+value of the next approximation with *g(x1, x0) = x1 - f(x1)(x1 - x0)/(f(x1)-f(x0))*.
 - An exception is thrown if at any moment the denominator *f(x1) - f(x0)* is zero.
 
 ### Output
