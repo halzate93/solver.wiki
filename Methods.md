@@ -6,8 +6,8 @@ Serves to find an approximation withouth too many effort.
 ### Closed
 Looks for a root in a closed interval *[a, b]*
 
-2. Bisection
-3. Fake Rule
+2. [Bisection](Bisection)
+3. [Fake Rule](FakeRule)
 
 ### Open
 Keeps improving an initial approximation *xa*
