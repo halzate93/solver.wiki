@@ -10,4 +10,4 @@ We are building a common component for both Desktop and Mobile versions of the s
 # Hierarchy
 And the methods used to solve the equations follow the next hierarchy:
 
-![Hierarchy](http://s30.postimg.org/6xk9pwj29/Fu_J3cqx_Wum_Kp_C2v8_CC8_C0.png)
+![Hierarchy](http://s21.postimg.org/fa02bqzo7/Class_Diagram.png)
