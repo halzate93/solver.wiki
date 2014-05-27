@@ -4,5 +4,6 @@ Used to solve equation systems depending in many special situations.
    * No pivoting strategy
    * Partial pivoting strategy
    * Total pivoting strategy
+
 ### Factorization
 2. [Gaussian-Factorization-PartialPivoting](Gaussian-Factorization-PartialPivoting)
