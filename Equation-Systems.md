@@ -1,1 +1,1 @@
-* [Gaussian-Elimination](Gaussian-Elimination)
+1. [Gaussian-Elimination](Gaussian-Elimination)
