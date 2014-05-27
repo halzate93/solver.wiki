@@ -4,4 +4,5 @@ This wiki is intended to be used as a reference for the solver application and a
 **To find documentation regarding any method visit the following sections:**
 * [Equation-Solving](Equation-Solving) page.
 * [Equation-Systems](Equation-Systems) page.
+
 To find architecture reference go to the [Architecture](Architecture) page.
