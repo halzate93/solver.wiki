@@ -10,49 +10,37 @@ and propagation error.
 
 ##Pseudocode
 ### Input
-- **x0:** The starting *x* value, or the initial approximation.
-- **n:** Max iteration count before exit.
-- **f(x):** A continuos function to evaluate *y* value for each *x*.
-- **f'(x):** The first derivative of f.
-- **t:** The error allowed in this execution of the method, it could
- be absolute or relative.
+- **A:** The squared coeficient matrix.
+- **b:** The independent terms vector.
+- **n:** The size of A.
+- **strategy:** The pivoting strategy used by the method.
 
 ### Process
-- Follows the same process as [Fixed Point](Fixed-Point) but calculates the
-value of the next approximation with *g(x) = x - f(x)/f'(x)*.
-- An exception is thrown if at any moment the function *f'(x)* is zero, if.
+- Creates the augmented matrix Ab.
+- Finds the pivot and calculates the correct multiplier for each row.
+- Calculates the new value for each row by: **fi -= fk * mik**
+- Uses any pivoting strategy to avoid small values in the main diagonal.
 
 ### Output
-- A root.
-- An approximation with an error less than *t*.
-- No roots found message.
-- *f'(x)* reached zero exception.
+- The final Ab matrix.
+- The solution vector.
+- A zero division exception.
 
 ````
-begin procedure newton(xa, t, n, f'(x), f(x))
-    y := f(x0)
-    dy := f'(x0)
-    i := 0
-    e := t + 1
+begin procedure gaussianElimination(A, b, n)
+    Ab := augmented(A, b);
+    for(k := 0; k < n; k++) do
+        Ab := pivoting(Ab);
+        if(A[k, k] = 0) error;
+        for(i := k + 1; i < n; i++) do
+            m := Ab[i, k]/Ab[k, k];
+            for(j := k; k < n+1; k++) do
+                Ab[i, j] -= Ab[k, j] * m;
+            endfor
+        endfor
+    endfor
 
-    while(y != 0 && e > t && i < n && dy != 0) do
-        xn := xa - y / dy
-        y := f(xn)
-        dy := f'(xn)
-        e := calcError(xa, xn)
-        xa := xn
-        i++
-    endwhile
-
-    if(y = 0) then
-        found root in xa
-    else if(e < t) then
-        found approximation with e < t in xa
-    else if(dy = 0)
-        f'(x) became zero
-    else
-        fail in i iterations
-    endif
-
+    print(Ab);
+    regresiveSustitution(Ab);
 end
 ````
