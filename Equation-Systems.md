@@ -1,4 +1,4 @@
-Used to solve equation systems depending in many special situations.
+Used to solve equation systems depending in many special situations, the systems have the form *Ax = b*.
 
 1. [Gaussian-Elimination](Gaussian-Elimination)
    * No pivoting strategy
@@ -6,7 +6,7 @@ Used to solve equation systems depending in many special situations.
    * Total pivoting strategy
 
 ### Factorization
-Transforms the problem Ax = b in LUx = b where L and U are triangular matrixes
-product from the factorization of the A matrix.
+Transforms the problem *Ax = b* in *LUx = b* where *L* and *U* are triangular matrixes
+product from the factorization of the *A* matrix.
 
 2. [Gaussian-Factorization-PartialPivoting](Gaussian-Factorization-PartialPivoting)
