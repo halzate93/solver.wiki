@@ -1,5 +1,7 @@
 Welcome to Solver's wiki.
 This wiki is intended to be used as a reference for the solver application and a theoretycal background on all the solving methods, also as a developer's guide to it's architecture and methods.
 
-* To find documentation regarding the equation solving (root finding) methods go to the [Equation-Solving](Equation-Solving) page.
-* To find architecture reference go to the [Architecture](Architecture) page.
+**To find documentation regarding any method visit the following sections:**
+* [Equation-Solving](Equation-Solving) page.
+* [Equation-Systems](Equation-Systems) page.
+To find architecture reference go to the [Architecture](Architecture) page.
