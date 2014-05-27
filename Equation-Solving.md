@@ -1,3 +1,5 @@
+Used to find roots to non-linear equatios.
+
 ### Preliminary
 Serves to find an approximation withouth too many effort.
 
