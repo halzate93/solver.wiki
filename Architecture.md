@@ -14,3 +14,4 @@ And the methods used to solve the equations follow the next hierarchy:
 ![Hierarchy](http://s21.postimg.org/fa02bqzo7/Class_Diagram.png)
 
 ### [System Solving Methods](Equation-Systems)
+![Hierarchy](http://s30.postimg.org/udjbww09t/Untitled_4.png)
