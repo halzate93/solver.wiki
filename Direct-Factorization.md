@@ -11,6 +11,7 @@ condition that must be met in order to complete de factorization.
 - *Cholesky: Ukk = Lkk*
 
 With this condition we can solve the equation:
+
 *lkk * ukk = akk - sum(p := 1 to k-1, lkp * upk)*
 
 And so, fill each one of the indexes for both matrixes.
