@@ -10,7 +10,7 @@ We are building a common component for both Desktop and Mobile versions of the s
 # Hierarchy
 And the methods used to solve the equations follow the next hierarchy:
 
-### [Root Finding Methods](EquationSolving)
+### [Root Finding Methods](Equation-Solving)
 ![Hierarchy](http://s21.postimg.org/fa02bqzo7/Class_Diagram.png)
 
-### [System Solving Methods](EquationSystems)
+### [System Solving Methods](Equation-Systems)
