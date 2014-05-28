@@ -3,7 +3,7 @@ one in each iteration until the *tolerance* is met or the method runs out of ite
 
 Each approximation is calculated by solving *xi* from the *equation i*, using the current
 values for the other *xj, i!=j*. Depending of the method we use the *x* values calculated
-for this iteration (**Gauss-Seidel**) or we use the ones from the last iteration (**Jacobi**).
+for this iteration (**Gauss-Seidel**), or we use the ones from the last iteration (**Jacobi**).
 
 We have many different ways to measure the dispersion between two approximations, many
 of them include the concept of norm, the norm is a way to order vectors using scalar
