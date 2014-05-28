@@ -19,5 +19,6 @@ product from the factorization of the *A* matrix.
 
 ### Iterative
 Starts with a given approximation to the correct answer and creates better approximations in each iteration.
+
 1. Jacobi
 2. Gauss - Seidel
