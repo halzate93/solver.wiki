@@ -15,3 +15,6 @@ And the methods used to solve the equations follow the next hierarchy:
 
 ### [System Solving Methods](Equation-Systems)
 ![Hierarchy](http://s30.postimg.org/udjbww09t/Untitled_4.png)
+
+# Package
+![Package](http://s22.postimg.org/6yap5r88h/Package_Diagram.png)
