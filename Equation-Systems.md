@@ -17,7 +17,7 @@ product from the factorization of the *A* matrix.
    * Dolittle
    * Cholesky
 
-### Iterative
+### [Iterative](IterativeSystemSolving)
 Starts with a given approximation to the correct answer and creates better approximations in each iteration.
 
 1. Jacobi
