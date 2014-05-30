@@ -39,6 +39,7 @@ That lets us with *3n - 4* equations and *3n - 3* variables to solve, we use a n
 ### Input
 - **p:** The points to create the *f* table.
 - **x:** The value to interpolate, it must be in the interval.
+- **t:** The method that will be used to fill the last equation.
 
 ### Process
 - Create the equation system to solve the spline.
@@ -51,18 +52,20 @@ That lets us with *3n - 4* equations and *3n - 3* variables to solve, we use a n
 - **A:** The equation system used to solve the *Px*.
 
 ````
-begin procedure directLUFactorization(p, x, n)
+begin procedure quadraticSpline(p, x, n, t)
    P := createVector(n);
    
-   for (i := 0; i < n; i++) do
-      P[i] := 1;
-      for (p = 0; p < n; p++) do
-         if(p != i) then
-            l[i] *= (x - xi)/(xi - xp);
-	 endif
-      endfor
-   endfor
+   fEquations := fillFEquations(p, x, n);
+   f'Equations := fillF'Equations(p, x, n);
+   if(t = natural)   
+      lastEquation := naturalSpline(p, x, n);
+   else
+      lastEquation := fixedSpline(p, x, n);
+   endif
+  
+   A := conformSystem(fEquations, f'Equations, lastEquation);
 
+   P := solve(A, py);
    print(P(x));
 end
 ````
