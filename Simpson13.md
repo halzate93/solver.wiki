@@ -18,7 +18,7 @@ This approximation can be abstracted to work with a given set of points, in this
 - **t:** The value for the trapezoid rule in the set of points. 
 
 ````
-begin procedure trapezoid(p, h)
+begin procedure simpson13(p, h)
    acum := f(x0) + f(xn);
    for(i := 1; i<n-1; i+=2) do
       acum += 4*f(xi);
