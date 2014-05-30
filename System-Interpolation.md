@@ -2,5 +2,7 @@ We need to create a *Px* that passes for all *n* points in our set, to to so, we
 
 ### System
 *a[0] x[0]^n + a[1] x[0]^(n-1) + ...+ a[n-1] x[0] + an*
+
 *a[0] x[1]^n + a[1] x[1]^(n-1) + ...+ a[n-1] x[1] + an *
+
 *... *
