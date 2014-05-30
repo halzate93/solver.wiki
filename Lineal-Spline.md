@@ -3,3 +3,28 @@ Given a set of points of size *n*, we can create *n - 1* lines that joins them, 
 *y = mx + b*
 
 *m = (f(x + h) - f(x))/h*
+
+
+### Input
+- **p:** The points to create the *f* table.
+- **x:** The value to interpolate, it must be in the interval.
+
+### Process
+- Calculate the slope and intercept for each interval.
+- Fit the *x* value in one of them and replace the value in order to get an approximation.
+
+### Output
+- **P:** The polinomy that interpolates the given set of points.
+- **f(x):** An approximation to the actual value of the function in the point *x*.
+
+````
+begin procedure linearSpline(p, x, n)
+   for (i := 0; i < n - 1; i++) do
+      m[i] := (py[i + 1] - py[i])/(px[i + 1] - px[i]);
+      b[i] := py[i] - m[i]* x;
+   endfor
+
+   P := formP(m, b);
+   print(P(x));
+end
+````
