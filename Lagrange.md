@@ -28,7 +28,7 @@ Each value of *L* is calculated as follows:
 - **L:** The values for the Lagrange factor in each point.
 
 ````
-begin procedure directLUFactorization(p, x, n)
+begin procedure lagrange(p, x, n)
    P := createVector(n);
    
    for (i := 0; i < n; i++) do
