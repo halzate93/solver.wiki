@@ -23,9 +23,12 @@ This approximation can be abstracted to work with a given set of points, in this
 ````
 begin procedure trapezoid(p, h)
    acum := f(x0) + f(xn);
-   for(i := 1; i<n; i++) do
-      acum += f(xi) + f(xi+1);
+   for(i := 1; i<n-1; i+=2) do
+      acum += 4*f(xi);
    endfor
-   return acum/h;
+   for(i := 2; i<n-2; i+=2) do
+      acum += 2*f(xi);
+   endfor
+   return acum * (h/3);
 end
 ````
