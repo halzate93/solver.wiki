@@ -23,7 +23,7 @@ Using a similar approach to the Quadratic Spline, we create an interpolation pol
 
 Then, we use a new condition, we also want the second derivative to be the same in the connection points, so the condition is  *f0''(x) = f1''(x), x E f0 ^ x E f1*, then we get *n - 2* equations:
 
-**f'(x):** *+(n - 2)*
+**f''(x):** *+(n - 2)*
 
 *a0 6x1 + b0 2 - a1 6x1 - b1 2 = 0*
 
@@ -64,13 +64,14 @@ begin procedure quadraticSpline(p, x, n, t)
    
    fEquations := fillFEquations(p, x, n);
    f'Equations := fillF'Equations(p, x, n);
+   f''Equations := fillF''Equations(p, x, n);
    if(t = natural)   
-      lastEquation := naturalSpline(p, x, n);
+      lastEquations := naturalSpline(p, x, n);
    else
-      lastEquation := fixedSpline(p, x, n);
+      lastEquations := fixedSpline(p, x, n);
    endif
   
-   A := conformSystem(fEquations, f'Equations, lastEquation);
+   A := conformSystem(fEquations, f'Equations, f''Equations, lastEquations);
 
    P := solve(A, py);
    print(P(x));
