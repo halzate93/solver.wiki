@@ -59,7 +59,7 @@ That lets us with *3n - 2* equations and *3n* variables to solve, we use a new r
 - **A:** The equation system used to solve the *Px*.
 
 ````
-begin procedure quadraticSpline(p, x, n, t)
+begin procedure cubicSpline(p, x, n, t)
    P := createVector(n);
    
    fEquations := fillFEquations(p, x, n);
