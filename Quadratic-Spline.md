@@ -2,7 +2,7 @@ Uses the same reasoning of the lineal spline, but adds a new condition to create
 
 With the condition *f0(x) = f1(x), x E f0 ^ x E f1*, we get *2n - 2* equations as follows:
 
-**f(x):**
+**f(x):** * 2n - 2*
 
 *a0 x0^2 + b0 x0 + c0 = f(x0)*
 
