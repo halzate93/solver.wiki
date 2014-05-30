@@ -8,9 +8,6 @@ This approximation can be abstracted to work with a given set of points, in this
 
 **tc(f, x0, xn)** = *(h/2)* * *(f(x0) + sum from i := 1 to n - 1(f(xi) + f(xi+1)) + f(xn))*
 
- **x:** The value to interpolate, it must be in the interval.
-- **t:** The method that will be used to fill the last equation.
-
 ### Input
 - **p:** The set of points.
 
