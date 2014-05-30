@@ -5,7 +5,7 @@ This wiki is intended to be used as a reference for the solver application and a
 * [Equation-Solving](Equation-Solving)
 * [Equation-Systems](Equation-Systems)
 * [Interpolation](Interpolation)
-* Derivatives
-* Integration
+* [Derivatives](Derivatives)
+* [Integration](Integration)
 
 To find architecture reference go to the [Architecture](Architecture) page.
