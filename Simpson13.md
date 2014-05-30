@@ -8,9 +8,6 @@ This approximation can be abstracted to work with a given set of points, in this
 
 **s13(f, x0, xn)** = *(h/3)* * *(f(x0) + 4sum from i := 1 step 2 to n - 1(f(xi)) + 2sum from i := 2 step 2 to n - 2(f(xi)) + f(xn)*
 
- **x:** The value to interpolate, it must be in the interval.
-- **t:** The method that will be used to fill the last equation.
-
 ### Input
 - **p:** The set of points.
 
