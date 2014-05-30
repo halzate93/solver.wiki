@@ -16,6 +16,8 @@ With the condition *f0(x) = f1(x), x E f0 ^ x E f1*, we get *2n - 2* equations a
 
 Then, we use a new condition, we also want the slope to be the same in the connection points, so the condition is  *f0'(x) = f1'(x), x E f0 ^ x E f1*, then we get *n - 1* equations:
 
+**f'(x):** *n - 1*
+
 *a0 2x1 + b0 - a1 2x1 - b1 = 0*
 
 *a1 2x2 + b1 - a2 2x2 - b2 = 0*
