@@ -26,6 +26,6 @@ begin procedure trapezoid(p, h)
    for(i := 1; i<n; i++) do
       acum += f(xi) + f(xi+1);
    endfor
-   return acum/h;
+   return acum * h/2;
 end
 ````
