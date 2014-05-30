@@ -14,7 +14,8 @@ Given a set of points of size *n*, we can create *n - 1* lines that joins them, 
 - Fit the *x* value in one of them and replace the value in order to get an approximation.
 
 ### Output
-- **P:** The polinomy that interpolates the given set of points.
+- **m:** The slope for every function.
+- **b:** The intercept for every function.
 - **f(x):** An approximation to the actual value of the function in the point *x*.
 
 ````
