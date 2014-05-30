@@ -26,7 +26,9 @@ Then, we use a new condition, we also want the second derivative to be the same 
 **f'(x):** *+(n - 2)*
 
 *a0 6x1 + b0 2 - a1 6x1 - b1 2 = 0*
+
 *a1 6x2 + b1 2 - a2 6x2 - b2 2 = 0*
+
 *...*
 
 That lets us with *3n - 2* equations and *3n* variables to solve, we use a new rule to create this last equation, we suppose *we know the slope* at the beginning or the end of the function, or we asume an inflection point in the beginning and the end of the function, these methods are respectively called **fixed borde** and **natural** splines.
