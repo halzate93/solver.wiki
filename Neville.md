@@ -1,0 +1,1 @@
+The Neville method is similiar to Lagrange, but it reuses the calready calculated values for P, and keeps creating better approximations until a given dispersion error is met or a max count of iterations is reached.
