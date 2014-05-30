@@ -1,0 +1,1 @@
+Uses the same reasoning of the lineal spline, but adds a new condition to create the interpolating polinomy: The connection point between the functions that share a point must be soft, to do so we make the first derivative in this point to be equal for both equations, this gives us a better approximation, but also gives us more variables to solve in the system.
