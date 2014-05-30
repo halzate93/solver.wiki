@@ -8,7 +8,7 @@ With a given set of points, we can calculate a polinomy *P* that includes all of
 
 This allows us to create a polinomy of the form:
 
-*P = Lo(x)f(x0) + L1(x)f(x1) + ... + Ln-1(x)f(xn-1) + Ln(x)f(xn)*
+*P = L0(x)f(x0) + L1(x)f(x1) + ... + Ln-1(x)f(xn-1) + Ln(x)f(xn)*
 
 Each value of *L* is calculated as follows:
 
