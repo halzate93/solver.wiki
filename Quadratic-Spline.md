@@ -34,3 +34,35 @@ That lets us with *3n - 4* equations and *3n - 3* variables to solve, we use a n
 **fixed border:** *+1*
 
 *f'(x) = v -> 2ax + b = 0*
+
+
+### Input
+- **p:** The points to create the *f* table.
+- **x:** The value to interpolate, it must be in the interval.
+
+### Process
+- Create the equation system to solve the spline.
+- Solve the system using any method from the last section to get the polinomy.
+- Evaluate the polinomy with the given *x* value.
+
+### Output
+- **P:** The polinomy that interpolates the given set of points.
+- **f(x):** An approximation to the actual value of the function in the point *x*.
+- **A:** The equation system used to solve the *Px*.
+
+````
+begin procedure directLUFactorization(p, x, n)
+   P := createVector(n);
+   
+   for (i := 0; i < n; i++) do
+      P[i] := 1;
+      for (p = 0; p < n; p++) do
+         if(p != i) then
+            l[i] *= (x - xi)/(xi - xp);
+	 endif
+      endfor
+   endfor
+
+   print(P(x));
+end
+````
