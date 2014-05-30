@@ -23,7 +23,7 @@ Calculating the values for the last table, we find each *b* value, that will be 
 - **f:** The table with the split differences.
 
 ````
-begin procedure directLUFactorization(p, x, n)
+begin procedure newtonWithDifferences(p, x, n)
    P := createVector(n);
    
    for (i := 0; i < n; i++) do
