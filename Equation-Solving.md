@@ -9,7 +9,7 @@ Serves to find an approximation withouth too many effort.
 Looks for a root in a closed interval *[a, b]*
 
 2. [Bisection](Bisection)
-3. [Fake Rule](Fake-Rule)
+3. [Fake Rule](False-Position)
 
 ### Open
 Keeps improving an initial approximation *xa*
